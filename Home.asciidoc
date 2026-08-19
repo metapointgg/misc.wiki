@@ -1,0 +1,314 @@
+I would make the Copilot prompt quite prescriptive so that it uses the Notebook references as an evidence base rather than simply producing a generic technology assessment.
+
+I am undertaking an initial technology governance and delivery assurance review for Skipton International.
+
+I need to produce a report for the Interim CTO at the end of my first two weeks covering:
+
+1. What is working
+2. What is not working / needs improvement
+3. What are the principal risks
+4. What are the opportunities for improvement
+
+## Systems in scope
+
+The assessment covers:
+
+* Temenos T24 / Transact
+* Jade
+* Salesforce
+* Banking Integration Portal (BIP) – developed and supported by BDO/C5
+* FCM – being implemented/configured by LTIMindtree
+
+Use the documents, meeting notes, emails and other references available within this Notebook as the evidence base for the assessment.
+
+Do not invent information or assume that a control, process or capability exists simply because it would normally be expected.
+
+Where there is insufficient evidence to reach a conclusion, explicitly state:
+
+**Not yet established / further evidence required**
+
+Where possible, identify the Notebook reference or source supporting each material observation.
+
+# 1. Executive Summary
+
+Prepare an initial executive summary covering:
+
+* Overall assessment of the current technology delivery and governance environment
+* Key areas that appear to be working effectively
+* Principal weaknesses or areas requiring improvement
+* Most significant risks identified so far
+* Most valuable near-term opportunities
+* Any matters that may require immediate Interim CTO attention
+
+Keep this section concise and suitable for a senior technology executive.
+
+Also create a summary table:
+
+| Priority | Observation | Systems affected | Potential impact | Recommended response |
+| -------- | ----------- | ---------------- | ---------------- | -------------------- |
+
+Do not include more than approximately 8 priority observations unless the evidence clearly warrants it.
+
+# 2. Scope and Assessment Approach
+
+Describe the assessment as an initial two-week review based on:
+
+* discussions and meetings
+* documentation reviewed
+* processes demonstrated
+* system and delivery observations
+* available technical and governance evidence
+
+Make clear that this is an initial assessment intended to establish priorities for further investigation and improvement rather than a formal audit.
+
+# 3. Cross-Cutting Technology Delivery Assessment
+
+Assess the evidence available across the following capabilities:
+
+1. Governance and ownership
+2. Change management
+3. Source and configuration control
+4. CI/CD and deployment automation
+5. Environment management
+6. Testing and QA
+7. Release management
+8. Segregation of duties and production access
+9. Architecture and integration governance
+10. Operational support and monitoring
+11. Documentation and runbooks
+12. Supplier governance
+13. Resilience, rollback and recovery
+14. Key-person and knowledge concentration risk
+
+For each capability identify:
+
+* What is working
+* What is not working / requires improvement
+* Risks
+* Opportunities
+* Evidence available
+* Evidence still required
+
+Look for patterns which apply across several systems rather than treating every observation as system-specific.
+
+# 4. Individual Platform Assessments
+
+Create a separate assessment for:
+
+## T24 / Temenos Transact
+
+## Jade
+
+## Salesforce
+
+## BIP – BDO/C5
+
+## FCM – LTIMindtree
+
+For each platform use the following structure:
+
+### What is working
+
+Identify existing good practice, capabilities, controls or strengths evidenced by the Notebook references.
+
+### What is not working / needs improvement
+
+Identify process weaknesses, manual dependencies, inconsistencies, control gaps or areas where existing arrangements appear ineffective.
+
+### Risks
+
+Translate weaknesses into clear technology, operational, delivery, security, resilience, supplier or governance risks.
+
+Describe the consequence rather than merely restating the weakness.
+
+For example:
+
+Instead of:
+
+"Deployment is manual."
+
+Prefer:
+
+"Reliance on manual deployment activities increases the likelihood of deployment error, environment inconsistency and difficulty reliably reproducing or recovering a release."
+
+### Opportunities
+
+Identify practical opportunities to improve control, efficiency, resilience, quality or delivery capability.
+
+### Further information required
+
+Identify gaps in the evidence and specific questions or artefacts that should be obtained before reaching a conclusion.
+
+# 5. Additional Third-Party Assessment
+
+For BIP and FCM specifically assess, where evidence exists:
+
+* Solution ownership
+* Technical ownership
+* Source code ownership and location
+* Skipton access to repositories and artefacts
+* Intellectual property considerations
+* Development/configuration standards
+* Change request process
+* Release process
+* Environment management
+* Testing responsibilities
+* Acceptance criteria
+* Defect management
+* Production deployment responsibilities
+* Operational support
+* Incident escalation
+* Service levels
+* Technical and operational documentation
+* Knowledge transfer
+* Key-person dependency
+* Supplier dependency
+* Exit and transition arrangements
+* Skipton's ability to independently operate, support or transition the solution
+
+For FCM also consider whether appropriate engineering, testing and governance controls are being established during implementation so that weaknesses are not inherited into BAU operation.
+
+# 6. Consolidated Findings
+
+Consolidate findings across all five platforms into four sections:
+
+## What's Working
+
+Identify good practice that should be retained or extended.
+
+## What's Not Working
+
+Group findings into common themes rather than simply repeating individual system observations.
+
+Possible themes may include, but should only be used where supported by evidence:
+
+* Change management
+* CI/CD
+* Manual deployment
+* Testing
+* Configuration management
+* Documentation
+* Supplier dependency
+* Architecture governance
+* Environment management
+* Production access
+* Knowledge concentration
+
+## Principal Risks
+
+Identify the most significant risks arising from the evidence.
+
+## Opportunities
+
+Identify opportunities to improve technology governance and delivery capability.
+
+# 7. Risk Register
+
+Create an initial risk register using:
+
+| ID | Risk | Systems affected | Likelihood | Impact | Rating | Existing controls | Recommended action | Evidence / source |
+| -- | ---- | ---------------- | ---------- | ------ | ------ | ----------------- | ------------------ | ----------------- |
+
+Use High / Medium / Low for likelihood and impact.
+
+Do not manufacture ratings where there is insufficient evidence. Flag these for validation where necessary.
+
+Focus on the principal risks rather than attempting to document every minor issue.
+
+# 8. Opportunities and Improvement Horizons
+
+Group improvement opportunities into:
+
+### Immediate – 0–30 days
+
+Issues that can be addressed quickly or require early intervention.
+
+### Near term – 1–3 months
+
+Improvements requiring coordinated delivery.
+
+### Strategic – 3–12 months
+
+Longer-term capability or governance improvements.
+
+For each opportunity state:
+
+* Objective
+* Systems affected
+* Expected benefit
+* Dependencies
+* Suggested priority
+
+# 9. Assessment Matrix
+
+Create a summary matrix for:
+
+| Capability                   | T24 | Jade | Salesforce | BIP | FCM |
+| ---------------------------- | --- | ---- | ---------- | --- | --- |
+| Governance / ownership       |     |      |            |     |     |
+| Source/configuration control |     |      |            |     |     |
+| Change management            |     |      |            |     |     |
+| CI/CD                        |     |      |            |     |     |
+| Environment control          |     |      |            |     |     |
+| Testing / QA                 |     |      |            |     |     |
+| Release management           |     |      |            |     |     |
+| Production access / SoD      |     |      |            |     |     |
+| Architecture / integration   |     |      |            |     |     |
+| Documentation                |     |      |            |     |     |
+| Resilience / rollback        |     |      |            |     |     |
+| Monitoring / support         |     |      |            |     |     |
+| Knowledge concentration      |     |      |            |     |     |
+| Supplier dependency          |     |      |            |     |     |
+
+Use the following assessment:
+
+* Green – broadly effective
+* Amber – improvement required
+* Red – material weakness or risk
+* Grey – not assessed, insufficient evidence or not applicable
+
+Do not assign a colour unless the available evidence reasonably supports it.
+
+Where evidence is incomplete use Grey rather than making an assumption.
+
+# 10. Evidence Gaps and Next Actions
+
+This is particularly important.
+
+After producing the initial assessment, create a prioritised list of information that I should obtain during the remainder of the two-week review.
+
+Use:
+
+| Priority | System / area | Evidence required | Why it matters | Suggested person/team |
+| -------- | ------------- | ----------------- | -------------- | --------------------- |
+
+Include specific questions that should be asked in upcoming meetings.
+
+# General Instructions
+
+Throughout the report:
+
+* Base conclusions on the Notebook references.
+* Distinguish clearly between facts, observations and interpretations.
+* Avoid unsupported assumptions.
+* Highlight contradictory evidence where different sources describe the same process differently.
+* Where something has only been stated verbally but not evidenced, identify it as such.
+* Reference the source material supporting significant findings wherever possible.
+* Use concise, professional language suitable for an Interim CTO.
+* Avoid overly critical language; describe weaknesses in terms of controls, process maturity and risk.
+* Recognise good practice as well as weaknesses.
+* Do not treat this as a formal audit.
+* Do not fill gaps with generic industry assumptions.
+
+Start by producing the report structure and populating every section that can currently be supported from the Notebook references.
+
+Where information is insufficient, insert **Not yet established / further evidence required** rather than attempting to complete the section.
+
+Finally, provide a separate section titled:
+
+# Priority Evidence to Gather Next
+
+Identify the 10–15 most valuable questions, documents, demonstrations or discussions that would allow the largest number of current gaps to be closed during the remainder of the two-week assessment.
+
+The **last section is particularly useful**: it should turn Copilot from simply writing the report into helping drive the remainder of your discovery. You can then rerun essentially the same prompt as you add meeting notes and documents, asking it to *“update the assessment using all current Notebook references and identify what has changed since the previous assessment”*.
+
